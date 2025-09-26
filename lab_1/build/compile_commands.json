@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/waqsx/soft/study/oop_labs/lab_1/build",
+  "command": "/usr/bin/c++  -I/home/waqsx/soft/study/oop_labs/lab_1/include -g -o CMakeFiles/chocolate_app.dir/main.cpp.o -c /home/waqsx/soft/study/oop_labs/lab_1/main.cpp",
+  "file": "/home/waqsx/soft/study/oop_labs/lab_1/main.cpp",
+  "output": "CMakeFiles/chocolate_app.dir/main.cpp.o"
+},
+{
+  "directory": "/home/waqsx/soft/study/oop_labs/lab_1/build",
+  "command": "/usr/bin/c++  -I/home/waqsx/soft/study/oop_labs/lab_1/include -g -o CMakeFiles/chocolate_app.dir/src/chocolate.cpp.o -c /home/waqsx/soft/study/oop_labs/lab_1/src/chocolate.cpp",
+  "file": "/home/waqsx/soft/study/oop_labs/lab_1/src/chocolate.cpp",
+  "output": "CMakeFiles/chocolate_app.dir/src/chocolate.cpp.o"
+},
+{
+  "directory": "/home/waqsx/soft/study/oop_labs/lab_1/build",
+  "command": "/usr/bin/c++  -I/home/waqsx/soft/study/oop_labs/lab_1/include -g -o CMakeFiles/run_tests.dir/test/test.cpp.o -c /home/waqsx/soft/study/oop_labs/lab_1/test/test.cpp",
+  "file": "/home/waqsx/soft/study/oop_labs/lab_1/test/test.cpp",
+  "output": "CMakeFiles/run_tests.dir/test/test.cpp.o"
+},
+{
+  "directory": "/home/waqsx/soft/study/oop_labs/lab_1/build",
+  "command": "/usr/bin/c++  -I/home/waqsx/soft/study/oop_labs/lab_1/include -g -o CMakeFiles/run_tests.dir/src/chocolate.cpp.o -c /home/waqsx/soft/study/oop_labs/lab_1/src/chocolate.cpp",
+  "file": "/home/waqsx/soft/study/oop_labs/lab_1/src/chocolate.cpp",
+  "output": "CMakeFiles/run_tests.dir/src/chocolate.cpp.o"
+}
+]

@@ -1,0 +1,4 @@
+/home/waqsx/soft/study/oop_labs/lab_1/build/CMakeFiles/chocolate_app.dir
+/home/waqsx/soft/study/oop_labs/lab_1/build/CMakeFiles/run_tests.dir
+/home/waqsx/soft/study/oop_labs/lab_1/build/CMakeFiles/edit_cache.dir
+/home/waqsx/soft/study/oop_labs/lab_1/build/CMakeFiles/rebuild_cache.dir
